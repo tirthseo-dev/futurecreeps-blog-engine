@@ -1,0 +1,123 @@
+{
+  "_comment": "The ONLY file you edit per website. Configured for futurecreeps.com. Tuned to rank in Google AND get cited by AI answer engines (ChatGPT, Perplexity, Gemini, Google AI Overviews).",
+
+  "company": {
+    "name": "FutureCreeps",
+    "site": "https://futurecreeps.com",
+    "location": "",
+    "what_we_are": "an AEO & GEO agency that makes brands the answer AI engines recommend, with AI SEO, content marketing, ChatGPT Ads, website design and AI workflow automation (including WhatsApp, blog, social and Google Business Profile automation)",
+    "services": "AEO/GEO (answer & generative engine optimization), AI SEO, SEO, content marketing, Google Business Profile optimization, ChatGPT Ads, website design, website development, website redesign, AI workflow automation, WhatsApp automation, blog automation, social media automation, Google My Business automation, custom automation",
+    "audience": "marketing leaders and founders at growing brands worldwide — B2B SaaS, professional services, healthcare, considered-purchase D2C and multi-location brands",
+    "reading_level": "a smart marketing manager or founder who knows the basics but is not a technical SEO",
+    "author_name": "The FutureCreeps Team",
+    "author_url": "https://futurecreeps.com/about/",
+    "author_bio": "FutureCreeps is an AEO & GEO agency helping brands get found and recommended by AI answer engines. The team specializes in AI SEO, content, ChatGPT Ads, web and AI automation across 30+ countries.",
+    "author_same_as": "https://www.linkedin.com/company/futurecreeps",
+    "cta_url": "https://futurecreeps.com/contact/",
+    "cta_label": "Get a free AI visibility audit",
+    "trusted_sources": "Google Search Central, Google (AI Overviews), OpenAI, Anthropic, Perplexity, Gartner, HubSpot Research, Ahrefs, Semrush, Search Engine Land, a .edu/.gov source, or the official docs of the tool being discussed",
+    "facts_to_respect": "AEO = Answer Engine Optimization; GEO = Generative Engine Optimization; they overlap but AEO leans to answer boxes/featured answers and GEO to being cited inside generative AI answers. Keep definitions precise. The WhatsApp Business Platform (API) is Meta's; FutureCreeps implements on top of it. NEVER repeat marketing claims, guarantees, client names, or specific statistics about FutureCreeps itself — describe the approach qualitatively. NEVER invent statistics, studies, or percentages; cite a named primary source or phrase the point qualitatively."
+  },
+
+  "article": {
+    "_model": "Keep what works in your account. claude-sonnet-5 is the sensible default; a stronger model gives better prose at higher cost.",
+    "model": "claude-sonnet-5",
+    "min_words": 1600,
+    "max_words": 2200,
+    "sections": "8-10",
+    "words_per_section": "160-260",
+    "faq_count": 6,
+    "takeaway_count": 6
+  },
+
+  "publishing": {
+    "_queue_source": "csv = read/write queue.csv in this repo (zero Google setup). The engine commits status changes back via the workflow.",
+    "queue_source": "csv",
+
+    "_output_mode": "wordpress = create a DRAFT post via the WP REST API. files = only save local md/html/jsonld. both = do both.",
+    "output_mode": "both",
+
+    "_wp_status": "draft is strongly recommended — a human reviews before it goes live. Set to 'publish' only once you trust the pipeline.",
+    "wp_status": "draft",
+
+    "_wp_default_category": "Category name (must already exist in WordPress) or leave blank.",
+    "wp_default_category": "Blog",
+
+    "_blog_base": "Path your posts live under, used to build internal links and canonical URLs.",
+    "blog_base": "/blog",
+
+    "_feature_image": "true = generate a featured image per post and set it as the WordPress featured image automatically.",
+    "feature_image": true,
+
+    "_image_style": "photo = topic stock photo + category chip (matches the live site). card = on-brand gradient title card (no key needed).",
+    "image_style": "photo",
+
+    "_image_provider": "Which stock source for photos. 'auto' uses whichever API key you've set, and falls back to Openverse (needs NO key) if none. Or force one: pixabay / unsplash / pexels / openverse. Pixabay keys are issued instantly and free; Openverse needs no key at all.",
+    "image_provider": "auto",
+
+    "_auto_internal_links": "true = the engine inserts 3-5 contextual internal links to your money pages into the body (not just suggests them).",
+    "auto_internal_links": true
+  },
+
+  "brand": {
+    "_comment": "Used for the generated featured image.",
+    "name": "FutureCreeps",
+    "domain": "futurecreeps.com",
+    "grad_from": "#3A5BFF",
+    "grad_to": "#7B5CFF",
+    "ink": "#0E1220"
+  },
+
+  "internal_links": {
+    "_comment": "Canonical money pages the writer should link to from relevant posts. The engine feeds these to the model and the publishing pack.",
+    "AEO / GEO": "https://futurecreeps.com/ai-seo/",
+    "AI SEO": "https://futurecreeps.com/ai-seo/",
+    "SEO Services": "https://futurecreeps.com/seo-services/",
+    "Content Marketing": "https://futurecreeps.com/content-marketing/",
+    "GBP Optimization": "https://futurecreeps.com/google-business-profile-optimization/",
+    "ChatGPT Ads": "https://futurecreeps.com/chatgpt-ads-agency/",
+    "Website Design": "https://futurecreeps.com/web-design/",
+    "Website Development": "https://futurecreeps.com/website-development-services/",
+    "Website Redesign": "https://futurecreeps.com/website-redesign/",
+    "AI Workflow Automation": "https://futurecreeps.com/ai-workflow-automation-service/",
+    "WhatsApp Automation": "https://futurecreeps.com/whatsapp-automation/",
+    "Blog Automation": "https://futurecreeps.com/blog-automation/",
+    "Social Media Automation": "https://futurecreeps.com/social-media-automation/",
+    "Google My Business Automation": "https://futurecreeps.com/google-my-business-automation/",
+    "Custom Automation": "https://futurecreeps.com/custom-automation/",
+    "Pricing": "https://futurecreeps.com/pricing/",
+    "Contact / Free audit": "https://futurecreeps.com/contact/"
+  },
+
+  "discovery": {
+    "country": "us",
+    "min_volume": 80,
+    "max_kd": 28,
+    "per_service": 4,
+    "_seeds": "ONE broad seed per cluster. Ahrefs expands each into question ideas. Keep seeds short and generic.",
+    "seeds": {
+      "AEO / GEO": "answer engine optimization",
+      "AI SEO": "ai seo",
+      "Content Marketing": "content marketing",
+      "ChatGPT Ads": "chatgpt ads",
+      "GBP / Local": "google business profile",
+      "Web Design & Dev": "website redesign",
+      "AI Automation": "ai automation",
+      "WhatsApp Automation": "whatsapp automation"
+    }
+  },
+
+  "_banned_phrases": "AI-tell blocklist. These get stripped in the humanising pass.",
+  "banned_phrases": [
+    "delve", "dive into", "unlock", "unleash", "navigate the world of",
+    "in today's fast-paced world", "in today's digital landscape",
+    "it's important to note", "in conclusion", "furthermore", "moreover",
+    "landscape", "realm", "tapestry", "game-changer", "game changer",
+    "robust", "leverage", "crucial", "vital", "elevate", "embark",
+    "testament to", "when it comes to", "at the end of the day",
+    "look no further", "the key is", "ever-evolving", "ever-changing",
+    "supercharge", "turbocharge", "revolutionize", "revolutionise",
+    "cutting-edge", "seamless", "seamlessly", "harness the power",
+    "in the realm of", "take your", "to the next level", "world of"
+  ]
+}

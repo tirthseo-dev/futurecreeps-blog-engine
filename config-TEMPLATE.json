@@ -1,0 +1,62 @@
+{
+  "_HOW_TO_USE": "This is the ONLY file that changes between websites. Copy it over config.json, replace every <ANGLE BRACKET> value, delete the _ comment fields, save.",
+
+  "company": {
+    "name": "<COMPANY NAME>",
+    "site": "https://<DOMAIN>",
+    "location": "<CITY, STATE or empty string if none>",
+    "what_we_are": "<finishes 'Write a blog post for [NAME], ___'>",
+    "services": "<comma-separated list of every service line>",
+    "audience": "<who reads this; local or global>",
+    "reading_level": "<e.g. a smart marketing manager who is not technical>",
+    "author_name": "<The COMPANY Team / Jane Smith, credentials>",
+    "author_url": "https://<DOMAIN>/about/",
+    "author_bio": "<2-3 sentences, concrete credentials>",
+    "author_same_as": "<a LinkedIn/official profile URL, or empty string>",
+    "cta_url": "https://<DOMAIN>/<contact-page>",
+    "cta_label": "<Get a free audit / Book a call>",
+    "trusted_sources": "<which organisations are authoritative in THIS field>",
+    "facts_to_respect": "<domain facts the model must not get wrong> AND an explicit ban on repeating the client's own marketing claims/stats/guarantees."
+  },
+
+  "article": {
+    "model": "claude-sonnet-5",
+    "min_words": 1600,
+    "max_words": 2200,
+    "sections": "8-10",
+    "words_per_section": "160-260",
+    "faq_count": 6,
+    "takeaway_count": 6
+  },
+
+  "publishing": {
+    "queue_source": "csv",
+    "output_mode": "both",
+    "wp_status": "draft",
+    "wp_default_category": "Blog",
+    "blog_base": "/blog"
+  },
+
+  "internal_links": {
+    "<Money page label>": "https://<DOMAIN>/<page>/"
+  },
+
+  "discovery": {
+    "country": "us",
+    "min_volume": 80,
+    "max_kd": 28,
+    "per_service": 4,
+    "seeds": {
+      "<Cluster One>": "<broad seed keyword>",
+      "<Cluster Two>": "<broad seed keyword>"
+    }
+  },
+
+  "banned_phrases": [
+    "delve", "dive into", "unlock", "unleash", "in today's digital landscape",
+    "it's important to note", "in conclusion", "furthermore", "moreover",
+    "landscape", "realm", "tapestry", "game-changer", "robust", "leverage",
+    "crucial", "vital", "elevate", "seamless", "seamlessly", "cutting-edge",
+    "revolutionize", "supercharge", "when it comes to", "look no further"
+  ]
+}
