@@ -455,28 +455,55 @@ def _wp_creds():
     return base, token
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None
+
+
+_WP_OPENER = urllib.request.build_opener(_NoRedirect)
+
+
+def _wp_send(url, data, headers, label):
+    """POST to a WP REST endpoint and return parsed JSON, with clear errors."""
+    req = urllib.request.Request(url, data=data, method="POST", headers=headers)
+    try:
+        with _WP_OPENER.open(req, timeout=120) as r:
+            body = r.read().decode("utf-8", "replace")
+            final = r.geturl()
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")
+        loc = e.headers.get("Location")
+        if e.code in (301, 302, 307, 308) and loc:
+            host = loc.split("/wp-json")[0]
+            raise RuntimeError(
+                f"{label}: WordPress redirected ({e.code}) to {host} . "
+                f"Set the WP_URL secret to exactly {host} (match www / non-www "
+                f"and https) and re-run.") from None
+        raise RuntimeError(f"{label}: WordPress {e.code}: {body[:200]}") from None
+    try:
+        return json.loads(body)
+    except ValueError:
+        snippet = body.strip()[:140].replace("\n", " ")
+        raise RuntimeError(
+            f"{label}: WordPress returned a non-JSON page from {final} "
+            f"(not the REST API). First characters: {snippet!r}. This is almost "
+            f"always a redirect or a security/firewall plugin blocking the REST "
+            f"API. Check {final} opens as JSON in a browser.") from None
+
+
 def wp_upload_media(img_path, slug, alt_text):
     """Upload a PNG to the WP media library; return (id, url)."""
     base, token = _wp_creds()
     data = pathlib.Path(img_path).read_bytes()
-    req = urllib.request.Request(f"{base}/wp-json/wp/v2/media", data=data,
-                                 method="POST", headers={
+    media = _wp_send(f"{base}/wp-json/wp/v2/media", data, {
         "Authorization": f"Basic {token}", "Content-Type": "image/png",
-        "Content-Disposition": f'attachment; filename="{slug}.png"'})
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            media = json.load(r)
-    except urllib.error.HTTPError as e:
-        detail = e.read().decode("utf-8", "replace")[:300]
-        raise RuntimeError(f"WordPress media {e.code}: {detail}") from None
+        "Content-Disposition": f'attachment; filename="{slug}.png"'}, "media upload")
     mid = media.get("id")
-    # set alt text
     try:
-        body = json.dumps({"alt_text": alt_text}).encode()
-        r2 = urllib.request.Request(f"{base}/wp-json/wp/v2/media/{mid}", data=body,
-                                    method="POST", headers={
-            "Authorization": f"Basic {token}", "Content-Type": "application/json"})
-        urllib.request.urlopen(r2, timeout=60).read()
+        _wp_send(f"{base}/wp-json/wp/v2/media/{mid}",
+                 json.dumps({"alt_text": alt_text}).encode(),
+                 {"Authorization": f"Basic {token}",
+                  "Content-Type": "application/json"}, "media alt-text")
     except Exception:
         pass
     return mid, media.get("source_url", "")
@@ -488,16 +515,9 @@ def wp_publish(title, content_html, slug, excerpt, status, featured_media=None):
                "content": content_html, "excerpt": excerpt}
     if featured_media:
         payload["featured_media"] = featured_media
-    body = json.dumps(payload).encode()
-    req = urllib.request.Request(f"{base}/wp-json/wp/v2/posts", data=body,
-                                 method="POST", headers={
-        "Authorization": f"Basic {token}", "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            data = json.load(r)
-    except urllib.error.HTTPError as e:
-        detail = e.read().decode("utf-8", "replace")[:300]
-        raise RuntimeError(f"WordPress {e.code}: {detail}") from None
+    data = _wp_send(f"{base}/wp-json/wp/v2/posts", json.dumps(payload).encode(),
+                    {"Authorization": f"Basic {token}",
+                     "Content-Type": "application/json"}, "post create")
     return data.get("link") or f"{base}/?p={data.get('id','')}"
 
 
@@ -544,8 +564,10 @@ def main():
     if "Status" not in fieldnames:
         sys.exit("ERROR: queue.csv needs a 'Status' column.")
 
-    todo = [r for r in rows
-            if str(r.get("Status", "")).strip().lower() in ("", "to write")]
+    def _retryable(s):
+        s = str(s).strip().lower()
+        return s in ("", "to write") or s.startswith("error")
+    todo = [r for r in rows if _retryable(r.get("Status", ""))]
     if not todo:
         print("Nothing to write. Mark rows 'To write' in queue.csv."); return
 
