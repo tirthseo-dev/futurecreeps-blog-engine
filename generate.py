@@ -465,6 +465,12 @@ _WP_OPENER = urllib.request.build_opener(_NoRedirect)
 
 def _wp_send(url, data, headers, label):
     """POST to a WP REST endpoint and return parsed JSON, with clear errors."""
+    # Send a browser-like User-Agent — many host firewalls (GoDaddy, etc.)
+    # block the default "Python-urllib" agent with an HTML page.
+    headers.setdefault("User-Agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36")
+    headers.setdefault("Accept", "application/json")
     req = urllib.request.Request(url, data=data, method="POST", headers=headers)
     try:
         with _WP_OPENER.open(req, timeout=120) as r:
