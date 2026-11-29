@@ -228,9 +228,6 @@ def _card(title, category, brand):
     for ln in lines[:4]:
         d.text((pad, y), ln, font=tf, fill=(255, 255, 255, 255))
         y += size + 12
-    ff = _font(_REG, 24)
-    d.text((pad, H - pad - 6), brand.get("domain", "futurecreeps.com"),
-           font=ff, fill=(255, 255, 255, 230))
     return img
 
 
