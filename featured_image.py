@@ -76,14 +76,22 @@ def _wrap(draw, text, font, max_w):
 import json as _json
 
 
+_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+       "(KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36")
+
+
 def _get_json(url, headers=None):
-    req = urllib.request.Request(url, headers=headers or {})
+    h = {"User-Agent": _UA, "Accept": "application/json"}
+    if headers:
+        h.update(headers)
+    req = urllib.request.Request(url, headers=h)
     with urllib.request.urlopen(req, timeout=40) as r:
         return _json.load(r)
 
 
 def _download(url):
-    with urllib.request.urlopen(url, timeout=60) as r:
+    req = urllib.request.Request(url, headers={"User-Agent": _UA})
+    with urllib.request.urlopen(req, timeout=60) as r:
         return Image.open(io.BytesIO(r.read())).convert("RGB")
 
 
@@ -121,9 +129,11 @@ def _unsplash(kw, key):
 
 
 def _openverse(kw, key=None):
-    q = urllib.parse.urlencode({"q": kw, "page_size": 10,
-                                "aspect_ratio": "wide", "license_type": "all"})
-    headers = {"User-Agent": "FutureCreeps-BlogEngine/1.0"}
+    # category=photograph excludes paintings / digitized artwork
+    q = urllib.parse.urlencode({"q": kw, "page_size": 12,
+                                "aspect_ratio": "wide", "category": "photograph",
+                                "license_type": "commercial"})
+    headers = {}
     if key:
         headers["Authorization"] = f"Bearer {key}"
     d = _get_json(f"https://api.openverse.org/v1/images/?{q}", headers)
