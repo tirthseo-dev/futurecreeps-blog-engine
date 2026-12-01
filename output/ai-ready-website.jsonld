@@ -1,0 +1,109 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to Make Your Website AI-Ready",
+  "description": "",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://futurecreeps.com/blog/ai-ready-website"
+  },
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {
+    "@type": "Organization",
+    "name": "The FutureCreeps Team",
+    "url": "https://futurecreeps.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FutureCreeps",
+    "url": "https://futurecreeps.com",
+    "sameAs": [
+      "https://www.linkedin.com/company/futurecreeps"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://futurecreeps.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://futurecreeps.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Make Your Website AI-Ready",
+      "item": "https://futurecreeps.com/blog/ai-ready-website"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What makes a website AI-friendly for ChatGPT and Perplexity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An AI-friendly website allows GPTBot, PerplexityBot, and similar crawlers in robots.txt, uses semantic HTML with clear headings, states answers directly in the first sentence of each section, and includes structured data like FAQPage schema so facts are easy to disambiguate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is an AI-ready website the same as an SEO-optimized website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not exactly. A traditionally SEO-optimized site targets keyword rankings and click-through rate, while an AI-ready (or llms ready) site also prioritizes direct, extractable answers and crawler access for AI systems \u2014 overlapping with classic SEO but going beyond it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does having an llms.txt file improve AI SEO rankings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An llms.txt file doesn't directly influence traditional search rankings, but it can help AI systems understand and navigate your site more accurately, which supports visibility in AI-generated answers alongside structural and content fixes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know if AI crawlers can access my site?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check your robots.txt file for explicit allow or disallow rules targeting GPTBot, Google-Extended, PerplexityBot, and ClaudeBot, then confirm your key pages render fully without requiring client-side JavaScript execution."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What schema markup matters most for AI visibility?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FAQPage, Article, Organization, and Product schema matter most, because they give AI systems structured, unambiguous facts about who you are, what you offer, and what questions you answer, which reduces the chance of a misquoted or inaccurate AI summary."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a slow website hurt its chances of being cited by AI engines?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Slow or unstable pages can be deprioritized by crawl budgets and may time out before being parsed, so Core Web Vitals and page speed stay relevant even though they're not AI-specific metrics."
+      }
+    }
+  ]
+}
+</script>
