@@ -1,0 +1,109 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to Rank on Perplexity AI in 2026",
+  "description": "",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://futurecreeps.com/blog/how-to-rank-on-perplexity"
+  },
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "author": {
+    "@type": "Organization",
+    "name": "The FutureCreeps Team",
+    "url": "https://futurecreeps.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FutureCreeps",
+    "url": "https://futurecreeps.com",
+    "sameAs": [
+      "https://www.linkedin.com/company/futurecreeps"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://futurecreeps.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://futurecreeps.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Rank on Perplexity AI in 2026",
+      "item": "https://futurecreeps.com/blog/how-to-rank-on-perplexity"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Perplexity AI use Google's index to find pages to cite?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No \u2014 Perplexity runs its own web crawler and retrieval system rather than relying on Google's index, though it benefits from the same signals of crawlable, well-structured, discoverable content (Perplexity Help Center)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to start ranking on Perplexity after publishing a page?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It varies, but because Perplexity's crawler fetches content closer to real time than traditional search indexing, well-structured new pages can show up in citations within days to a few weeks rather than the months typical of competitive Google rankings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do backlinks still matter for getting cited on Perplexity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Backlinks still matter indirectly \u2014 they help Perplexity's crawler discover your page and signal general credibility \u2014 but direct citation decisions weigh answer clarity and cross-source corroboration more heavily than link volume alone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can small or local brands rank on Perplexity, or does it favor big publishers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Small and local brands can rank on Perplexity, especially for specific, narrow questions where a large publisher hasn't bothered to write a direct, well-sourced answer. Niche clarity beats generic authority for these queries more often than you'd expect."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is ranking on Perplexity part of AEO or GEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ranking on Perplexity sits primarily under GEO (Generative Engine Optimization), since it involves being cited inside a generative AI answer, though the practices overlap heavily with AEO's focus on direct, answer-box-ready content."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the single highest-leverage change to make first for Perplexity SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rewrite the opening sentence of every key section on your existing top pages so it directly answers the implied question, before you touch anything else. This one fix often impro"
+      }
+    }
+  ]
+}
+</script>
