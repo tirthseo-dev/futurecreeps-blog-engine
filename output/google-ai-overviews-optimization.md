@@ -1,0 +1,44 @@
+EYEBROW: AEO & GEO
+
+# How to Show Up in Google AI Overviews
+
+*By The FutureCreeps Team  ·  Updated December 2026  ·  9 min read*
+
+:::quick-answer
+QUICK ANSWER
+Google AI Overviews optimization means [writing content](https://futurecreeps.com/content-marketing/) that answers one specific question directly, backs its claims with named sources, and ranks well in regular organic search — because Google pulls almost all of its Overview citations from pages already sitting on page one. There's no submission form, no special sitemap, no magic tag. You get cited by being the clearest, most trustworthy answer to a real question someone typed into Google. That means the work looks less like traditional keyword targeting and more like writing a reference entry: state the answer, support it with a source Google can verify, and structure the page so a system extracting text can lift a clean passage without needing the rest of the article for context. Sites that treat this as a separate discipline from SEO usually waste effort chasing tactics that don't exist — there's no "AI Overview sitemap" to submit, no meta tag that flags a page as citation-ready, and no paid placement. The only lever is the underlying page quality and how directly it answers the query.
+:::
+
+:::key-takeaways
+KEY TAKEAWAYS
+- **AI Overviews lean hard on pages already ranking on page one. Traditional SEO isn't dead — it's the entry fee.** A page with no organic footprint for a query almost never appears in that query's Overview, regardless of how well-written it is.
+- **Pages that state the answer in the first sentence get quoted more than pages that build up to it over three paragraphs.** Google's extraction systems favor passages that read as complete answers on their own, without needing the surrounding paragraphs for context.
+- **Original data and first-hand detail get cited more often, simply because an AI can't paraphrase something it can't find anywhere else.** A proprietary survey, a tested result, or a first-person account of doing the thing described tends to outperform a rewritten summary of someone else's findings.
+- **Lists, tables, and defined terms are easier for Google's extraction systems to lift word for word.** A numbered sequence of steps or a short glossary entry gets pulled cleanly in a way a dense paragraph often doesn't.
+- **Ranking #1 and getting cited aren't the same thing. We've seen pages in position 6 get quoted over the page in position 1.** The Overview is choosing the clearest passage, not necessarily the page Google's ranking algorithm likes best overall.
+- **"SGE optimization" isn't a separate thing anymore. SGE became AI Overviews in May 2024 — same game, new name.** Any strategy document still referencing "Search Generative Experience" as a distinct target is describing a feature that no longer exists under that name.
+:::
+
+**Google AI Overviews optimization** is the practice of structuring and sourcing a page so Google's generative system picks it as a citation inside that AI-written box above the regular results. It overlaps with [standard SEO](https://futurecreeps.com/seo-services/) more than people assume. But it rewards direct answers and demonstrable expertise over keyword stuffing, and that's a real shift in how you write. A page built around a dozen variations of the same keyword phrase, repeated until it reads awkwardly, tends to perform worse here than a page that uses the term once, naturally, and then answers the question without padding. The pages that get cited most consistently read like something a person wrote to actually settle a question, not something assembled to rank for a term.
+
+## What are Google AI Overviews and how do they work?
+
+**Google AI Overviews** are AI-generated summaries sitting above the normal search results, pulling from multiple pages and stitching them into one answer with linked citations. Google rolled them out broadly in May 2024, after running the feature as a Labs experiment called Search Generative Experience from May 2023 onward, and they now show up across a large share of informational searches, according to [Google's own AI Overviews documentation](https://developers.google.com/search/docs/appearance/ai-features).
+
+Here's the part people miss: the system uses Gemini to write the response, then grounds that response in Google's existing web index and ranking systems. It doesn't crawl the web on its own or keep a separate pool of sources to cite from. That has a blunt practical consequence. If your page doesn't rank for a query in regular search, it almost certainly won't show up in that query's Overview either. Google has said as much directly — Overviews draw on the same core ranking systems as standard search. So a site with thin content, weak trust signals, or crawl problems hits the same ceiling in Overviews that it hits everywhere else. No shortcut around that.
+
+This creates a few practical edge cases worth knowing. A page blocked by [robots.txt](https://futurecreeps.com/website-development-services/) or carrying a stray `noindex` tag won't be considered at all, even if the content itself is excellent — Google can't ground a citation in a page it isn't allowed to read. Pages that rely heavily on JavaScript to render their main content sometimes get indexed late or incompletely, which can delay eligibility for weeks after publication. And for a brand-new page on a brand-new domain, there's usually a lag of several weeks to a few months before Google has crawled it enough times, and gathered enough trust signals, to treat it as a serious candidate for either a top-ten ranking or a citation slot. If a page has just gone live, patience matters more than tweaking.
+
+## What correlates with getting cited in AI Overviews?
+
+**Google AI Overviews optimization** success tracks closely with three things: ranking in the top organic results for a query, answering a specific sub-question cleanly, and citing your own sources. You don't need the #1 spot — Overviews cite results from positions 3 through 10 constantly — but the source page is almost always on page one. A page sitting on page two rarely shows up, even if it covers the topic well, simply because the Overview's grounding system is pulling from the same shortlist that populates the visible results.
+
+Past the baseline ranking requirement, a few patterns keep showing up in the pages that get quoted:
+
+- **Direct-answer structure**: the page states a conclusion or definition in the first sentence of a section, not the fourth. A page explaining passport renewal timeframes that opens with "Routine renewal currently takes 6 to 8 weeks" gets lifted more often than one that opens with a paragraph about why passports matter before getting to the number.
+- **Topical specificity**: the cited passage answers one narrow question instead of circling a broad topic. A section titled "How much does X cost in California" outperforms a general "Guide to X" page for a query asking specifically about California pricing.
+- **Demonstrated expertise**: original research, a named author with real credentials, first-hand experience — Google's E-E-A-T framework calls out "experience" explicitly as a quality signal, per [Google Search Central's guidance on creating helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content-people-first-content). A medical page authored by a named physician with a linked credential tends to clear a bar that an unsigned corporate blog post doesn't, especially for health and finance queries where Google applies its stricter "Your Money or Your Life" scrutiny.
+- **Freshness relative to the query**: for anything involving prices, regulations, or version numbers, [pages updated within the last few months](https://futurecreeps.com/blog-automation/) get preferred over older pages making the same claim, even if the older page ranks higher overall. A tax-filing deadline page last edited two years ago is a weaker citation candidate than one updated this filing season, regardless of domain authority.
+- **Clean formatting for extraction**: short paragraphs, labeled steps, and tables of comparable items get pulled with less rewriting than a single dense block of text covering the same ground, since the system is extracting a passage rather than summarizing an entire page from scratch.
+
+One edge case worth flagging: duplicate or near-duplicate content across a site — the same explanation copy-pasted across several product pages, for instance — tends to suppress citation chances for all of those pages at once, because Google's systems struggle to pick a single authoritative version. Consolidating that kind of repeated content onto one well-sourced page, rather than spreading it across five thin ones, is usually the fastest fix.

@@ -1,0 +1,53 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to Show Up in Google AI Overviews",
+  "description": "",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://futurecreeps.com/blog/google-ai-overviews-optimization"
+  },
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "author": {
+    "@type": "Organization",
+    "name": "The FutureCreeps Team",
+    "url": "https://futurecreeps.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FutureCreeps",
+    "url": "https://futurecreeps.com",
+    "sameAs": [
+      "https://www.linkedin.com/company/futurecreeps"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://futurecreeps.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://futurecreeps.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Show Up in Google AI Overviews",
+      "item": "https://futurecreeps.com/blog/google-ai-overviews-optimization"
+    }
+  ]
+}
+</script>
