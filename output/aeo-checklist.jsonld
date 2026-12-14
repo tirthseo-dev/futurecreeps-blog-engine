@@ -1,0 +1,109 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "AEO Checklist: 12 Steps to Get Cited by AI",
+  "description": "",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://futurecreeps.com/blog/aeo-checklist"
+  },
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "author": {
+    "@type": "Organization",
+    "name": "The FutureCreeps Team",
+    "url": "https://futurecreeps.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FutureCreeps",
+    "url": "https://futurecreeps.com",
+    "sameAs": [
+      "https://www.linkedin.com/company/futurecreeps"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://futurecreeps.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://futurecreeps.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AEO Checklist: 12 Steps to Get Cited by AI",
+      "item": "https://futurecreeps.com/blog/aeo-checklist"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the fastest step on an AEO checklist to implement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rewriting the first sentence of each section so it directly answers the question is the fastest step. No new tools, no technical access \u2014 just an editorial pass on pages you already have."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does AEO replace traditional SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. AEO builds on the same foundation as SEO \u2014 helpful, well-structured, trustworthy content \u2014 and adds an extraction layer so AI engines can lift and cite your answers directly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to get cited by ChatGPT or Perplexity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There's no fixed timeline. It depends on your domain's existing authority, how often AI engines re-crawl your category, and how many third-party sources already mention your brand. Expect visibility to build over weeks to months, not overnight."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need schema markup to get cited by AI engines?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It isn't strictly required, but it helps a lot. Schema lets AI crawlers parse entities, facts, and relationships on your page, which cuts the chance of misattribution or losing out to a better-structured competitor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can small or local brands show up in AI answers, not just big companies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. AI engines often favor specific, well-structured, well-sourced answers over brand size, which is why multi-location and niche B2B brands regularly out-cite much larger competitors on narrow, high-intent questions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between an AEO checklist and a GEO checklist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They're largely the same checklist applied to two outputs. AEO work tends to target answer boxes and featured snippets in search results. GEO work targets being cited or paraphrased inside generative AI chat responses."
+      }
+    }
+  ]
+}
+</script>
