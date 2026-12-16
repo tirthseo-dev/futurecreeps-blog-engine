@@ -1,0 +1,109 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How Do AI Overviews Choose Their Sources?",
+  "description": "",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://futurecreeps.com/blog/how-ai-overviews-choose-sources"
+  },
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "author": {
+    "@type": "Organization",
+    "name": "The FutureCreeps Team",
+    "url": "https://futurecreeps.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FutureCreeps",
+    "url": "https://futurecreeps.com",
+    "sameAs": [
+      "https://www.linkedin.com/company/futurecreeps"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://futurecreeps.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://futurecreeps.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How Do AI Overviews Choose Their Sources?",
+      "item": "https://futurecreeps.com/blog/how-ai-overviews-choose-sources"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Google use a different index for AI Overviews than for regular search?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, Google has stated that AI Overviews draw from the same core web index and ranking systems used for regular search results, rather than a separate AI-only database (Google Search Central)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take for a page to start appearing in AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There's no fixed timeline; it depends on how quickly the page is crawled, indexed, and evaluated as relevant and trustworthy for the query, which can range from days to several weeks after publishing or updating a page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do backlinks still matter for AI Overview citations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, backlinks remain a meaningful trust signal because AI Overviews rely on the same underlying ranking systems that use backlinks as part of broader authority evaluation, alongside relevance and structure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can small or new brands get cited in AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, small or new brands can get cited, particularly for niche, specific questions where a well-structured, well-attributed answer beats a larger competitor's less direct coverage of the same sub-topic."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between AEO and GEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AEO (Answer Engine Optimization) focuses on earning placement in answer boxes and featured snippets within search engines, while GEO (Generative Engine Optimization) focuses on being cited or quoted inside generative AI answers like ChatGPT or Perplexity; the two overlap heavily in practice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does adding a FAQ section help a page get cited by AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A well-written FAQ section can help, because it phrases content as direct question-and-answer pairs, which mirrors the format AI systems are built to extract and quote."
+      }
+    }
+  ]
+}
+</script>

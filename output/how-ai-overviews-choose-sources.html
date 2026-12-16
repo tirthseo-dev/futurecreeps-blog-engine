@@ -1,0 +1,258 @@
+<style>
+.fc-eyebrow{font:600 12px/1 ui-monospace,monospace;letter-spacing:2px;color:#3A5BFF;text-transform:uppercase}
+.fc-callout{border:1px solid #e6e8f0;border-radius:12px;padding:16px 18px;margin:20px 0;background:#f8f9fe}
+.fc-callout .callout-label{margin:0 0 6px;font:700 11px/1 ui-monospace,monospace;letter-spacing:1.5px;color:#5b6072}
+.fc-quick-answer{background:#eef2ff;border-color:#c9d4ff}
+.fc-cta{background:linear-gradient(135deg,#eef2ff,#f3eeff);border-color:#d7ccff}
+.fc-key-takeaways{background:#f1fbf6;border-color:#bfe9d4}
+.fc-author{background:#f6f7fb}
+article.fc-post table{border-collapse:collapse;width:100%;margin:16px 0}
+article.fc-post th,article.fc-post td{border:1px solid #e0e3ee;padding:8px 10px;text-align:left;vertical-align:top}
+article.fc-post th{background:#f1f3f9}
+</style>
+<article class="fc-post">
+<p class="fc-eyebrow">AEO &amp; GEO</p>
+<p><em>By The FutureCreeps Team  ·  Updated December 2026  ·  9 min read</em></p>
+<div class="fc-callout fc-quick-answer"><p class="callout-label">QUICK ANSWER</p><p>AI Overviews choose sources by matching a page's content to query intent, then favoring pages that show clear expertise, direct answers, clean formatting, and agreement from other credible pages. Google's generative systems still pull from its core web index, so <strong>how AI Overviews choose sources</strong> comes down to the same ranking and crawlability signals that have always mattered, not some hidden AI-only database.</p></div>
+<div class="fc-callout fc-key-takeaways"><p class="callout-label">KEY TAKEAWAYS</p><ul>
+<li><strong>AI Overviews draw from Google's existing search index, not a separate AI-only database.</strong></li>
+<li><strong>Pages that answer a question in the first sentence get extracted more often than pages that build up to it.</strong></li>
+<li><strong>Corroboration matters: if three credible sites say the same thing, the overview is more likely to cite one of them.</strong></li>
+<li><strong>Structured content — lists, tables, clear headers — is easier for the system to lift cleanly.</strong></li>
+<li><strong>Crawlability and indexing come first; a page that isn't indexed can't be cited, no matter how good it is.</strong></li>
+<li><strong>E-E-A-T signals (experience, expertise, authority, trust) influence selection the same way they influence organic rankings.</strong></li>
+</ul></div>
+<p>AI Overviews are Google's generative search feature that summarizes an answer at the top of results and links to the sources it pulled from. Marketers ask one simple question about it: what makes Google pick one page over another when it writes that summary? The answer sits where classic SEO meets a newer generative retrieval layer, and the two overlap more than people expect.</p>
+<h2>What determines which sources AI Overviews cite?</h2>
+<p>AI Overviews cite sources based on a mix of <strong>ai source selection</strong> signals: relevance to the query, demonstrated expertise, content structure, and agreement across several credible pages. Google has confirmed that AI Overviews run on the same web ranking systems used in regular search, so a page generally needs to be eligible to rank organically before it's eligible for citation (<a href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central</a>).</p>
+<p>Here's roughly how it works. The system retrieves a set of candidate pages that already rank well for the query, then uses a language model to stitch together an answer from the strongest passages across those pages. A page gets picked when it contains a passage that directly answers one sub-question the model is trying to fill — and that's not necessarily the page sitting at position one overall. A page ranking sixth can still get cited if it has the cleanest, most self-contained explanation of a single point nobody else nailed. Google has said plainly that quality guidance for AI features mirrors its long-standing search quality guidance. There isn't a separate rulebook hiding somewhere to game.</p>
+<h2>How is this different from how Google ranks normal search results?</h2>
+<p>Normal search ranking surfaces whole pages in a ranked list. AI Overviews extract specific passages and recombine them into one answer, which changes what "winning" actually looks like. In classic SEO you're optimizing to be the best overall page for a query. In AEO and GEO you're optimizing for a specific passage — often one sentence or a short block — to be the clearest, most quotable answer to one piece of the question.</p>
+<p>That distinction has real consequences. A long, wandering article can still rank on page one through overall relevance and backlinks, but it might get skipped entirely in an AI Overview if no single section answers a sub-question cleanly. Meanwhile a shorter, tightly structured page can beat a longer competitor for citation purposes, simply because its sections stand on their own and answer discrete questions directly. Write for extraction, not just for ranking. That's the whole shift in one sentence.</p>
+<h2>What are the main AI citation factors?</h2>
+<p>The main <strong>ai citation factors</strong> are topical relevance, source credibility, content structure, freshness, and corroboration across multiple sites. None of these work alone. A page usually needs several working together before it gets selected, not just one standout trait.</p>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>What it means</th>
+<th>How to signal it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Relevance</td>
+<td>The page directly addresses the query intent</td>
+<td>Mirror the exact question phrasing in headers</td>
+</tr>
+<tr>
+<td>Credibility</td>
+<td>The source shows real expertise or authority</td>
+<td>Author bios, named sources, original data</td>
+</tr>
+<tr>
+<td>Structure</td>
+<td>Content is easy to parse and extract</td>
+<td>Short paragraphs, lists, tables, clear H2s</td>
+</tr>
+<tr>
+<td>Corroboration</td>
+<td>Other reputable sites say something similar</td>
+<td>Align with named, citable industry sources</td>
+</tr>
+<tr>
+<td>Freshness</td>
+<td>Content reflects current information</td>
+<td>Visible update dates, current examples</td>
+</tr>
+<tr>
+<td>Crawlability</td>
+<td>The page can actually be indexed</td>
+<td>Clean HTML, no blocked resources, fast load</td>
+</tr>
+</tbody>
+</table>
+<p>No single factor guarantees inclusion. A page that's strong on structure but weak on credibility, or the reverse, loses out to one that scores reasonably well across all six.</p>
+<h2>Does domain authority still matter for AI Overviews?</h2>
+<p>Yes, domain authority still matters. But it works as one input among several rather than a standalone requirement for citation. Google has repeated, more than once, that AI features rely on the same helpful-content and quality systems used across search, which weigh site-wide trust alongside page-level relevance (<a href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central</a>).</p>
+<p>What this means in practice: a smaller or newer brand can still get cited if its page answers a niche question better than anyone else's — but it's competing against established domains on the broader, more contested queries. That's genuinely good news for growing brands. Niche, well-answered questions are winnable even against much bigger competitors, because the system picks the best passage for that specific sub-question. It doesn't just default to the biggest site on the internet.</p>
+<h3>Where authority comes from</h3>
+<ul>
+<li><strong>Backlinks from relevant sites</strong> — still a core trust signal in Google's broader ranking systems.</li>
+<li><strong>Consistent topical coverage</strong> — publishing depth on a subject over time, not one article and done.</li>
+<li><strong>External mentions and citations</strong> — being referenced by other credible sources, including inside other AI-generated content.</li>
+</ul>
+<h3>Where authority doesn't help</h3>
+<ul>
+<li><strong>Generic, broad-match content</strong> — authority won't save a page that doesn't actually answer the question asked.</li>
+<li><strong>Thin updates to old pages</strong> — swapping the date without improving the substance rarely moves the needle.</li>
+<li><strong>Keyword-stuffed headers</strong> — mimicking question phrasing without delivering a real answer underneath fools nobody, including the model.</li>
+</ul>
+<h2>How do Perplexity and ChatGPT choose sources differently from Google?</h2>
+<p>Perplexity and ChatGPT select sources through live web retrieval plus their own ranking heuristics, which tend to favor clarity and directness over raw domain authority. Google AI Overviews leans on its own search index and ranking systems. Perplexity runs live web searches and says directly that it favors pages which are well-structured and quick to answer the query, according to its own documentation (<a href="https://www.perplexity.ai/hub">Perplexity</a>). OpenAI describes ChatGPT's browsing and search features as retrieving and summarizing current web content when a query needs live information (<a href="https://openai.com/index/introducing-chatgpt-search/">OpenAI</a>), rather than pulling purely from a static training snapshot.</p>
+<p>Here's the practical takeaway: the mechanics differ under the hood, but the content requirements converge. Across all three systems, a page with a direct, well-structured answer backed by named credible sources beats a vague or purely promotional one. Build properly for one answer engine, and you usually help your standing with the others too. That's the core logic behind GEO (Generative Engine Optimization), sitting next to but distinct from AEO (Answer Engine Optimization).</p>
+<h2>Does page structure really affect whether AI engines pick a source?</h2>
+<p>Yes. Structure has a measurable effect on whether these systems can extract and cite a source, because they pull clean passages instead of reading a whole page holistically. A passage buried inside a long paragraph with no heading is much harder to lift cleanly than the same information presented as a short, labeled answer under a question-style H2.</p>
+<p>Concretely, this means:</p>
+<ol>
+<li><strong>Lead each section with the answer</strong>, not the build-up — the first sentence should hold up if read on its own, out of context.</li>
+<li><strong>Use question-phrased headers</strong> that mirror how someone would actually ask it, including through voice or chat interfaces.</li>
+<li><strong>Break genuinely comparative information into tables</strong> — one of the easiest formats for a language model to parse and quote without mangling it.</li>
+<li><strong>Keep sections self-contained.</strong> Skip "as mentioned above" phrasing that forces the reader, or the model, to hold context from somewhere else on the page.</li>
+</ol>
+<p>Search Engine Land has reported that publishers doing well in AI Overviews consistently lean on clearer structural signals — descriptive headers, scannable lists, direct answers near the top of sections — rather than relying purely on backlink volume or sheer domain size (<a href="https://searchengineland.com/">Search Engine Land</a>).</p>
+<h2>Common mistakes brands make trying to get cited by AI Overviews</h2>
+<ul>
+<li><strong>Burying the answer in the third paragraph.</strong> AI systems extract the clearest nearby passage. If your real answer sits under three sentences of scene-setting, a competitor's cleaner section wins the citation instead.</li>
+<li><strong>Writing for keywords instead of questions.</strong> Stuffing a header with a keyword phrase, without actually phrasing it as a question, misses how both users and models search.</li>
+<li><strong>Treating AI Overviews as a one-time optimization.</strong> Source selection shifts as the index updates and competitors publish sharper answers. Pages need periodic review, not a single rewrite and a shrug.</li>
+<li><strong>Ignoring technical crawlability.</strong> A beautifully written page blocked by robots.txt, slow to load, or badly indexed simply isn't eligible. Content quality doesn't matter if the page never gets seen.</li>
+<li><strong>Skipping named sources and specifics.</strong> Vague claims without attribution read as less credible to human readers and to the quality systems behind AI features alike.</li>
+<li><strong>Over-optimizing for one engine only.</strong> A page built narrowly around Google's exact format can miss the more conversational phrasing Perplexity or ChatGPT users actually type.</li>
+</ul>
+<h2>How do you actually start optimising a page to be chosen as a source?</h2>
+<p>Start by auditing your existing content against the core <strong>ai source selection</strong> signals, then rework your highest-potential pages before you create anything new. Chasing every topic at once dilutes the effort. A focused rebuild of a handful of pages tends to show results faster than a broad rewrite spread thin across fifty.</p>
+<ol>
+<li><strong>Identify the exact questions your audience asks</strong> — use real search queries, PAA boxes, and the phrasing customers use in support tickets or sales calls.</li>
+<li><strong>Audit top pages for buried answers</strong> — check whether the first sentence under each header actually answers the implied question, or just gestures at it.</li>
+<li><strong>Add structure where it's missing</strong> — convert dense paragraphs into lists or tables wherever the content is genuinely comparative or sequential.</li>
+<li><strong>Attribute every factual claim</strong> — link to a named, credible source instead of stating a number or trend as if it's self-evident.</li>
+<li><strong>Check indexing and crawlability</strong> — confirm the page is indexed in Google Search Console and loads without blocked resources.</li>
+<li><strong>Monitor citations over time</strong> — track which pages get pulled into AI Overviews or quoted by ChatGPT and Perplexity, and double down on what's actually working.</li>
+</ol>
+<div class="fc-callout fc-cta"><p><strong>Not sure why your competitors show up in AI Overviews and you don't?</strong>
+FutureCreeps audits your existing content and site structure against the exact signals AI engines use for source selection, then rebuilds the highest-opportunity pages to earn citations. We work across AI SEO, content, and technical fixes so a page is eligible to be chosen in the first place.
+<strong>→ Get a free AI visibility audit at https://futurecreeps.com/contact/</strong></p></div>
+<h2>Can a brand influence AI Overviews without ranking #1 organically?</h2>
+<p>Yes. A brand can be cited in an AI Overview without holding the top organic spot, because citation selection runs on passage-level relevance, not overall page rank. This is one of the more encouraging realities of AEO and GEO work: a page ranking fifth or sixth, or one that doesn't even rank prominently for the broad head term, can still get pulled into a generative answer if it contains the clearest explanation of one specific sub-question within that topic.</p>
+<p>This happens because the retrieval system is often assembling an answer from several sources at once, each contributing a fragment. A company page that ranks modestly overall but explains one niche point unusually well — a pricing structure, a regulatory distinction, a technical comparison — can be the one selected for that slice of the answer. For growing brands without a market leader's backlink profile, this is the realistic path in. Win the specific question first. Worry about the whole category later.</p>
+<h2>Frequently asked questions</h2>
+<h3>Does Google use a different index for AI Overviews than for regular search?</h3>
+<p>No, Google has stated that AI Overviews draw from the same core web index and ranking systems used for regular search results, rather than a separate AI-only database (<a href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central</a>).</p>
+<h3>How long does it take for a page to start appearing in AI Overviews?</h3>
+<p>There's no fixed timeline; it depends on how quickly the page is crawled, indexed, and evaluated as relevant and trustworthy for the query, which can range from days to several weeks after publishing or updating a page.</p>
+<h3>Do backlinks still matter for AI Overview citations?</h3>
+<p>Yes, backlinks remain a meaningful trust signal because AI Overviews rely on the same underlying ranking systems that use backlinks as part of broader authority evaluation, alongside relevance and structure.</p>
+<h3>Can small or new brands get cited in AI Overviews?</h3>
+<p>Yes, small or new brands can get cited, particularly for niche, specific questions where a well-structured, well-attributed answer beats a larger competitor's less direct coverage of the same sub-topic.</p>
+<h3>What's the difference between AEO and GEO?</h3>
+<p>AEO (Answer Engine Optimization) focuses on earning placement in answer boxes and featured snippets within search engines, while GEO (Generative Engine Optimization) focuses on being cited or quoted inside generative AI answers like ChatGPT or Perplexity; the two overlap heavily in practice.</p>
+<h3>Does adding a FAQ section help a page get cited by AI Overviews?</h3>
+<p>A well-written FAQ section can help, because it phrases content as direct question-and-answer pairs, which mirrors the format AI systems are built to extract and quote.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central: AI features and your website</a></li>
+<li><a href="https://www.perplexity.ai/hub">Perplexity: How Perplexity works</a></li>
+<li><a href="https://openai.com/index/introducing-chatgpt-search/">OpenAI: Introducing ChatGPT Search</a></li>
+</ul>
+<div class="fc-callout fc-author"><p class="callout-label">ABOUT THE AUTHOR</p><p>FutureCreeps is an AEO &amp; GEO agency helping brands get found and recommended by AI answer engines. The team specializes in AI SEO, content, ChatGPT Ads, web and AI automation across 30+ countries.</p></div>
+</article>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How Do AI Overviews Choose Their Sources?",
+  "description": "",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://futurecreeps.com/blog/how-ai-overviews-choose-sources"
+  },
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "author": {
+    "@type": "Organization",
+    "name": "The FutureCreeps Team",
+    "url": "https://futurecreeps.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FutureCreeps",
+    "url": "https://futurecreeps.com",
+    "sameAs": [
+      "https://www.linkedin.com/company/futurecreeps"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://futurecreeps.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://futurecreeps.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How Do AI Overviews Choose Their Sources?",
+      "item": "https://futurecreeps.com/blog/how-ai-overviews-choose-sources"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Google use a different index for AI Overviews than for regular search?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, Google has stated that AI Overviews draw from the same core web index and ranking systems used for regular search results, rather than a separate AI-only database (Google Search Central)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take for a page to start appearing in AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There's no fixed timeline; it depends on how quickly the page is crawled, indexed, and evaluated as relevant and trustworthy for the query, which can range from days to several weeks after publishing or updating a page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do backlinks still matter for AI Overview citations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, backlinks remain a meaningful trust signal because AI Overviews rely on the same underlying ranking systems that use backlinks as part of broader authority evaluation, alongside relevance and structure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can small or new brands get cited in AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, small or new brands can get cited, particularly for niche, specific questions where a well-structured, well-attributed answer beats a larger competitor's less direct coverage of the same sub-topic."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between AEO and GEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AEO (Answer Engine Optimization) focuses on earning placement in answer boxes and featured snippets within search engines, while GEO (Generative Engine Optimization) focuses on being cited or quoted inside generative AI answers like ChatGPT or Perplexity; the two overlap heavily in practice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does adding a FAQ section help a page get cited by AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A well-written FAQ section can help, because it phrases content as direct question-and-answer pairs, which mirrors the format AI systems are built to extract and quote."
+      }
+    }
+  ]
+}
+</script>
