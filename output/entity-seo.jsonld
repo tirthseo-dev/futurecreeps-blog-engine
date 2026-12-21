@@ -1,0 +1,109 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Entity SEO: How to Build Topical Authority",
+  "description": "Discover entity SEO strategies to build topical authority, earn knowledge graph trust, and get cited by AI\u2014read the full guide",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://futurecreeps.com/blog/entity-seo"
+  },
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "author": {
+    "@type": "Organization",
+    "name": "The FutureCreeps Team",
+    "url": "https://futurecreeps.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FutureCreeps",
+    "url": "https://futurecreeps.com",
+    "sameAs": [
+      "https://www.linkedin.com/company/futurecreeps"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://futurecreeps.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://futurecreeps.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Entity SEO: How to Build Topical Authority",
+      "item": "https://futurecreeps.com/blog/entity-seo"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is an entity in SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An entity in SEO is a uniquely identifiable person, place, organization, or concept that search engines and AI models can recognize and connect to related facts, independent of the specific words used to describe it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between entity SEO and schema markup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Schema markup is one tool used to implement entity SEO \u2014 the code that explicitly labels entities and their attributes for machines. Entity SEO is the broader strategy, and it also includes content structure, naming consistency, and third-party corroboration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does entity SEO replace keyword research?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Keyword research still tells you what language your audience uses to search. Entity SEO uses that research to build a map of real-world things and relationships, rather than stopping at phrase-level optimization."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know if my brand is recognized as an entity by Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Search your brand name directly. If Google returns a knowledge panel with your logo, description, and facts on the right-hand side, your brand is recognized as a distinct entity in its Knowledge Graph."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can small or local businesses benefit from entity SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Local entity SEO is often faster to establish than it is in large, competitive categories, because consistent NAP data, an accurate Google Business Profile, and local schema quickly disambiguate a small business as one specific, verifiable local entity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does entity SEO help with AI Overviews and ChatGPT answers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Entity SEO helps because AI Overviews, ChatGPT, and similar tools favor sources they can confidently identify and cross-verify. A brand with consistent, well-structured entity data is lower-risk to cite than one with fragmented or unverifiable information."
+      }
+    }
+  ]
+}
+</script>
