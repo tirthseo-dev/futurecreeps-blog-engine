@@ -1,0 +1,109 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Technical SEO Checklist for AI Crawlers",
+  "description": "",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://futurecreeps.com/blog/technical-seo-checklist"
+  },
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "author": {
+    "@type": "Organization",
+    "name": "The FutureCreeps Team",
+    "url": "https://futurecreeps.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FutureCreeps",
+    "url": "https://futurecreeps.com",
+    "sameAs": [
+      "https://www.linkedin.com/company/futurecreeps"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://futurecreeps.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://futurecreeps.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Technical SEO Checklist for AI Crawlers",
+      "item": "https://futurecreeps.com/blog/technical-seo-checklist"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does blocking GPTBot hurt my SEO rankings on Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No \u2014 GPTBot is OpenAI's crawler and has no connection to Google's ranking systems. Blocking it affects whether ChatGPT can reference your content. It has zero bearing on Google Search rankings, which are governed by Googlebot and Google-Extended separately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know if an AI crawler is visiting my website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check your server or CDN access logs and filter by user-agent string for names like GPTBot, PerplexityBot, or ClaudeBot. If your hosting doesn't expose raw logs, tools like Cloudflare's analytics dashboard or a log-analysis plugin can surface this for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to add GPTBot to robots.txt manually, or is it allowed by default?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's allowed by default unless a disallow rule exists under its specific user-agent or the wildcard User-agent: . You only need to add a rule if you want to explicitly allow or block it. Otherwise, the absence of a rule means access is permitted."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a page rank well on Google but still be invisible to ChatGPT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, and it happens constantly. Usually it comes down to crawler-specific blocks or rendering gaps. Googlebot renders JavaScript and has decades of indexing infrastructure behind it, while GPTBot and similar bots are newer and far less patient with JavaScript-heavy or inconsistently accessible pages."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does schema markup help AI engines cite my content?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Indirectly, yes. Schema markup helps crawlers parse entities, facts, and relationships faster and more reliably, which supports accurate citation even though it isn't a direct ranking factor for AI answers. It's most useful on FAQ, Article, and Organization page types."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between a crawlability checklist and a content checklist for AI SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A crawlability checklist covers whether a bot can access and read your page at all \u2014 robots.txt, server access, rendering. A content checklist covers what happens once the bot can read it \u2014 clarity, structure, whether the content actually answers the question being asked. You need both. Crawlability comes first, always."
+      }
+    }
+  ]
+}
+</script>
