@@ -1,0 +1,53 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Internal Linking Strategy for SEO and AI",
+  "description": "Learn how an internal linking strategy boosts rankings and AI citations with pillar clusters, anchor text tips, and click depth fixes\u2014read the full guide.",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://futurecreeps.com/blog/internal-linking-strategy"
+  },
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "author": {
+    "@type": "Organization",
+    "name": "The FutureCreeps Team",
+    "url": "https://futurecreeps.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FutureCreeps",
+    "url": "https://futurecreeps.com",
+    "sameAs": [
+      "https://www.linkedin.com/company/futurecreeps"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://futurecreeps.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://futurecreeps.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Internal Linking Strategy for SEO and AI",
+      "item": "https://futurecreeps.com/blog/internal-linking-strategy"
+    }
+  ]
+}
+</script>
